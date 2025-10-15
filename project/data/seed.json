@@ -1,0 +1,128 @@
+{
+    "accounts": [
+        {
+            "id": "acc1",
+            "name": "Kaspi",
+            "balance": 30000,
+            "currency": "₸"
+        },
+        {
+            "id": "acc2",
+            "name": "Halyk",
+            "balance": 15000,
+            "currency": "₸"
+        },
+        {
+            "id": "acc3",
+            "name": "Cash",
+            "balance": 5000,
+            "currency": "₸"
+        }
+    ],
+    "categories": [
+        {
+            "id": "food",
+            "name": "Еда",
+            "parent_id": null,
+            "type": "expense"
+        },
+        {
+            "id": "transport",
+            "name": "Транспорт",
+            "parent_id": null,
+            "type": "expense"
+        },
+        {
+            "id": "salary",
+            "name": "Зарплата",
+            "parent_id": null,
+            "type": "income"
+        }
+    ],
+    "transactions": [
+        {
+            "id": "t1",
+            "cat_id": "salary",
+            "account_id": "acc1",
+            "amount": 100000,
+            "date": "2025-09-01"
+        },
+        {
+            "id": "t2",
+            "cat_id": "food",
+            "account_id": "acc1",
+            "amount": -3500,
+            "date": "2025-09-02"
+        },
+        {
+            "id": "t3",
+            "cat_id": "transport",
+            "account_id": "acc2",
+            "amount": -700,
+            "date": "2025-09-02"
+        },
+        {
+            "id": "t4",
+            "cat_id": "food",
+            "account_id": "acc3",
+            "amount": -2500,
+            "date": "2025-09-04"
+        },
+        {
+            "id": "t5",
+            "cat_id": "transport",
+            "account_id": "acc1",
+            "amount": -900,
+            "date": "2025-09-05"
+        },
+        {
+            "id": "t6",
+            "cat_id": "food",
+            "account_id": "acc2",
+            "amount": -2800,
+            "date": "2025-09-07"
+        },
+        {
+            "id": "t7",
+            "cat_id": "salary",
+            "account_id": "acc2",
+            "amount": 120000,
+            "date": "2025-09-10"
+        },
+        {
+            "id": "t8",
+            "cat_id": "food",
+            "account_id": "acc1",
+            "amount": -4200,
+            "date": "2025-09-11"
+        },
+        {
+            "id": "t9",
+            "cat_id": "food",
+            "account_id": "acc1",
+            "amount": 120.0,
+            "date": "2025-10-15"
+        },
+        {
+            "id": "t10",
+            "cat_id": "food",
+            "account_id": "acc1",
+            "amount": -120.0,
+            "date": "2025-10-15"
+        }
+    ],
+    "budgets": [
+        {
+            "id": "b1",
+            "cat_id": "food",
+            "limit": 50000,
+            "period": "month"
+        },
+        {
+            "id": "b2",
+            "cat_id": "transport",
+            "limit": 20000,
+            "period": "month"
+        }
+    ]
+}
